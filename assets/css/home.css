@@ -1046,3 +1046,24 @@ main {
     width: 100%;
   }
 }
+
+.book-link,
+.book-item a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Remove underline and default link colours */
+a:link,
+a:visited,
+a:hover,
+a:active {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Keep your book title styling */
+.book-item h3 {
+    text-decoration: none;
+    color: inherit;
+}
